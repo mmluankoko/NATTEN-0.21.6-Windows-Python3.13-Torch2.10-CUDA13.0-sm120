@@ -48,25 +48,22 @@ hardware on which this release was directly tested.
 
 ### Download and install
 
+Use the exact Python executable that launches ComfyUI.
+
+#### Option 1: Download and install manually
+
 Download the wheel from the
 [latest GitHub Release](https://github.com/mmluankoko/NATTEN-0.21.6-Windows-Python3.13-Torch2.10-CUDA13.0-sm120/releases/latest),
-then install it into the Python environment used by ComfyUI:
+then place it in the directory containing the `ComfyUI` folder and run:
 
 ```powershell
-python -m pip install --no-deps "NATTEN-0.21.6+torch2100cu130-cp313-cp313-win_amd64.whl"
+.\ComfyUI\.venv\Scripts\python.exe -m pip install --no-deps ".\NATTEN-0.21.6+torch2100cu130-cp313-cp313-win_amd64.whl"
 ```
 
-Direct installation:
+#### Option 2: Install directly from GitHub
 
 ```powershell
-python -m pip install --no-deps "https://github.com/mmluankoko/NATTEN-0.21.6-Windows-Python3.13-Torch2.10-CUDA13.0-sm120/releases/download/natten-v0.21.6-py313-torch2.10-cu130-sm120/NATTEN-0.21.6%2Btorch2100cu130-cp313-cp313-win_amd64.whl"
-```
-
-Use the exact Python executable that launches ComfyUI. For a ComfyUI virtual
-environment, for example:
-
-```powershell
-.\ComfyUI\.venv\Scripts\python.exe -m pip install --no-deps "NATTEN-0.21.6+torch2100cu130-cp313-cp313-win_amd64.whl"
+.\ComfyUI\.venv\Scripts\python.exe -m pip install --no-deps "https://github.com/mmluankoko/NATTEN-0.21.6-Windows-Python3.13-Torch2.10-CUDA13.0-sm120/releases/download/natten-v0.21.6-py313-torch2.10-cu130-sm120/NATTEN-0.21.6%2Btorch2100cu130-cp313-cp313-win_amd64.whl"
 ```
 
 `--no-deps` is intentional: it prevents pip from replacing the PyTorch build
@@ -185,27 +182,25 @@ RTX 5090 Laptop GPU。
 
 ### 下载和安装
 
+必须使用启动 ComfyUI 的那个 Python 可执行文件。
+
+#### 方法一：下载后手动安装
+
 从
 [最新 GitHub Release](https://github.com/mmluankoko/NATTEN-0.21.6-Windows-Python3.13-Torch2.10-CUDA13.0-sm120/releases/latest)
-下载轮子，然后安装到 ComfyUI 实际使用的 Python 环境：
+下载轮子，把它放到包含 `ComfyUI` 文件夹的目录，然后运行：
 
 ```powershell
-python -m pip install --no-deps "NATTEN-0.21.6+torch2100cu130-cp313-cp313-win_amd64.whl"
+.\ComfyUI\.venv\Scripts\python.exe -m pip install --no-deps ".\NATTEN-0.21.6+torch2100cu130-cp313-cp313-win_amd64.whl"
 ```
 
-也可以直接联网安装：
+#### 方法二：直接从 GitHub 在线安装
 
 ```powershell
-python -m pip install --no-deps "https://github.com/mmluankoko/NATTEN-0.21.6-Windows-Python3.13-Torch2.10-CUDA13.0-sm120/releases/download/natten-v0.21.6-py313-torch2.10-cu130-sm120/NATTEN-0.21.6%2Btorch2100cu130-cp313-cp313-win_amd64.whl"
+.\ComfyUI\.venv\Scripts\python.exe -m pip install --no-deps "https://github.com/mmluankoko/NATTEN-0.21.6-Windows-Python3.13-Torch2.10-CUDA13.0-sm120/releases/download/natten-v0.21.6-py313-torch2.10-cu130-sm120/NATTEN-0.21.6%2Btorch2100cu130-cp313-cp313-win_amd64.whl"
 ```
 
-请使用启动 ComfyUI 的那个 Python。以虚拟环境安装为例：
-
-```powershell
-.\ComfyUI\.venv\Scripts\python.exe -m pip install --no-deps "NATTEN-0.21.6+torch2100cu130-cp313-cp313-win_amd64.whl"
-```
-
-这里故意使用 `--no-deps`，避免 pip 替换 ComfyUI 当前正在使用的 PyTorch。
+这里使用 `--no-deps` 是为了防止 pip 替换 ComfyUI 当前使用的 PyTorch。
 
 ### 验证 CUDA NATTEN
 
