@@ -256,4 +256,5 @@ SHA256：
 
 NATTEN Windows wheel, NATTEN 0.21.6, Python 3.13 wheel, PyTorch 2.10,
 CUDA 13.0, cu130, Blackwell, sm120, sm_120, RTX 5090, ComfyUI,
-Pixal3D, Pixal3D-ComfyUI, libnatten Windows.
+Pixal3D, Pixal3D-ComfyUI, libnatten Windows,
+NATTEN-0.21.6+torch2100cu130-cp313-cp313-win_amd64.whl.
